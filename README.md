@@ -1,24 +1,30 @@
 # Dawnwatch
 
-**Crown Realms · Browser beta · v2.3.0**
+**Crown Realms · Online browser beta · v3.0.0**
 
-[Play together](https://dawnwatch.seanharris.net/?play=kingdom) · [Start solo](https://dawnwatch.seanharris.net/) · [Crown beta](https://crown-beta--dawnwatch-realms.netlify.app/?play=kingdom) · [Patch notes](PATCH-NOTES.md)
+[Play together](https://dawnwatch.seanharris.net/?play=kingdom) · [Crown beta](https://crown-beta--dawnwatch-realms.netlify.app/?play=kingdom) · [Patch notes](PATCH-NOTES.md)
 
-![The road from Dawnspire across the river toward Frostcross in the expanded Crownlands](kingdom.png)
+![A Stormguard company raises its first flag in Wind Heath](v3-flag.png)
 
-Build a city, lead your troops and join a friend to capture a rival stronghold. Watch the gate closely. Once the truce ends, the former owners can rally to take it back.
+## Pick your commander
 
-## Walls and wider kingdoms
+Each city has one permanent commander. Choose between ten specialties, all starting at **52 power**. Tap your portrait to spend talent points, equip a new weapon or lead troops into battle.
 
-In **City**, tap **Walls** to see your current defense. Preview the costs and bonuses of all 25 levels, then follow the crew at the gate as it raises the next course of stone.
-
-| Plan an upgrade | Watch the masons | Reach level 25 |
+| Commander | Talent paths | Weapon skills |
 | --- | --- | --- |
-| ![Wall level planner](levels.png) | ![Builders and cranes at the home gate](masons.png) | ![The completed gate and its golden sun wheel](dawn-gate.png) |
+| ![Naya Vale at level one with Gatewatch](v3-commander.png) | ![Hunt, Command and Support](v3-talents.png) | ![Mirror Edge and Shield riposte](v3-weapon.png) |
 
-[Compare the old and new map](PATCH-NOTES.md#the-road-north) · [Open the illustrated notes](https://dawnwatch.seanharris.net/patch-notes)
+## Plant your first flag
 
-## Play with a friend
+Join a friend in the same live kingdom. Found separate cities, join one alliance and open **Alliance → Territory**. Take 100 wood and a company of troops to a free block by your castle. Once the flag goes up, gather resources there for 25% more supplies.
+
+| Alliance hall | Beta city packs | City walls |
+| --- | --- | --- |
+| ![Stormguard with members, territory and management tools](v3-alliance.png) | ![Three optional beta packs, free to test](v3-packs.png) | ![Wall levels and upgrade bonuses](levels.png) |
+
+[Read the full 3.0.0 notes](PATCH-NOTES.md) · [Open illustrated notes](https://dawnwatch.seanharris.net/patch-notes)
+
+## Rally together
 
 1. Each player opens [Live kingdoms](https://dawnwatch.seanharris.net/?play=kingdom) and joins the same kingdom with AI rivals enabled. Build separate cities and join the same alliance.
 2. Open **Alliance → Conquests → Thorn Gate**. One player starts a rally and the other joins it. Check that both armies appear before you launch.
@@ -31,6 +37,6 @@ In **City**, tap **Walls** to see your current defense. Preview the costs and bo
 
 ## Returning players
 
-Reopen the same web address and browser where you saved your city. Both play links reach the same live kingdoms, but each browser keeps its own shortcuts. For an older installed version, open **Settings → Check for updates**. Solo saves stay in the browser. Keep an offline copy before clearing site data.
+Reopen the same web address and browser where you saved your city. Both play links reach the same live kingdoms, but each browser keeps its own shortcuts. For an older installed version, open **Settings → Check for updates**. Visit Commander → Power & VIP to check for an eligible progress import before clearing browser data.
 
 Dawnwatch is a test release. Beta progress may reset. Test shop purchases do not charge real money.

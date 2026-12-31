@@ -1,6 +1,50 @@
 # Dawnwatch patch notes
 
-[Play live](https://dawnwatch.seanharris.net/?play=kingdom) · [Play solo](https://dawnwatch.seanharris.net/) · [Crown beta](https://crown-beta--dawnwatch-realms.netlify.app/?play=kingdom) · [Screenshot gallery](README.md)
+[Play live](https://dawnwatch.seanharris.net/?play=kingdom) · [Crown beta](https://crown-beta--dawnwatch-realms.netlify.app/?play=kingdom) · [Screenshot gallery](README.md)
+
+## 3.0.0 · Commanders and territories
+
+Released 31 December 2026 UTC
+
+[See the screenshots](README.md#pick-your-commander)
+
+### One commander per city
+
+Choose from ten commanders across two houses. Everyone starts with **52 hero power**. Your choice stays with the city. Existing cities keep their selected commander, levels and equipment ranks. Rarity belongs to weapons.
+
+- **Hunt, Command and Support** share a pool of talent points. A point in a skill opens the one below it. Reach rank 3 in a branch’s final skill for another 2% company strength. At level 60 you have 59 points across 70 ranks, so choose which strengths to develop.
+- **50 personal weapons** give each commander five choices. From lowest to highest, the order is Uncommon, Common, Rare, Epic and Legendary. On a weapon strike, Rare and higher gear adds a signature effect. Naya’s Mirror Edge weakens incoming attacks. Iri’s Thornsong hits harder on the second shot. Rhea’s Thunderhoof hits hardest on the charge.
+- **Victory rewards** rotate from your commander to guards, archers, riders and siege. From a fresh start your commander is guaranteed at least Rare on victory 6, Epic on 16 and Legendary on 31. Duplicate drops improve ranks. Forge a missing weapon with star iron.
+- **Online play only.** Find your existing city on its original web address. Under **Commander → Power & VIP**, an eligible save on the same browser can supply earlier progress once per live city. The higher level carries its talents. Better equipped weapons carry over by tier and rank to the permanent commander. This does not bring troops, currency or territory.
+
+### The frontier
+
+New cities start in Zone 1. Open **Kingdom → Gather** to send troops to an orchard, cedar grove or gold seam. Each of 1,000 regions contains 18 deposits. A deposit is reserved while a company works it, then needs a minute to replenish.
+
+| Zone | Deposit levels |
+| --- | --- |
+| 1 | 1–3 |
+| 2 | 3–4 |
+| 3 | 4–5 |
+| 4 | 5–6 |
+
+Scroll out one step or pinch inward on the kingdom map for the atlas. Lead your army to a destination with a tap or drag. Select a city or field army to preview nearby available land before moving your own city. Recall your commander before relocating.
+
+### Alliances and power
+
+- **Alliance → Territory** lets troops raise a 4 × 4 flag for 100 wood. Build from the castle or expand next to a finished flag. Raising a flag takes eight seconds after arrival. Gather inside the block for 25% extra yield, then guard it for a further 15% for five minutes.
+- Search the roster, assign ranks, handle applications, track contributions, share stores and fund gathering technology. Compare alliances in Rankings.
+- Completed upgrades update your profile and alliance power. A level 1 building reaching level 2 adds **2,000 power**. Research, training and commander progress also count. Claim a daily gift at VIP levels 1–10. The gift resets at midnight UTC.
+
+### City packs
+
+Open **Commander → City packs**. All three are one-time beta activations per city. The prices are previews. There is no charge or renewal.
+
+| Pack | Preview | What you receive |
+| --- | --- | --- |
+| Double Research | $9.99 | A second research desk for 30 days. Receive 100 gems and four hours of universal speedups immediately and every 24 hours for 30 deliveries total. |
+| Second Builder | $4.99 | A permanent extra construction crew, 250 gems and five hours of universal speedups. |
+| City Fund | $14.99 | 10,500 gems across Citadel levels 5, 10, 15, 20, 25 and 30. Completed milestones count. |
 
 ## 2.3.0 · Walls and wider kingdoms
 
@@ -10,7 +54,7 @@ Released 31 December 2026 UTC
 
 Follow the road north from Dawnspire to Galewell. Compare the same stretch of Wind Heath at **59% zoom**.
 
-| Before · 2.2.0 | Now · 2.3.0 |
+| Before · 2.2.0 | After · 2.3.0 |
 | --- | --- |
 | ![Dawnspire and nearby towns packed along a grid of roads](wind-heath-old.png) | ![Dawnspire among open fields, trees and a winding river road](wind-heath.png) |
 
